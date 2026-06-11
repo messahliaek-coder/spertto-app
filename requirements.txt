@@ -1,16 +1,2 @@
-# ================================================================================
-# SPERTTO X MATRIX v6.0 - Dependencies
-# ================================================================================
-
-# Core Framework
 flet>=0.85.0
-
-# Network & HTTP
 requests>=2.31.0
-
-# Optional: Real Chromecast Support ( uncomment if needed )
-pychromecast>=13.0.0
-zeroconf>=0.130.0
-
-# Optional: Enhanced Device Discovery
-scapy>=2.5.0
